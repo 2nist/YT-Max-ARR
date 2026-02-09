@@ -1,0 +1,596 @@
+{
+  "file": "test/test.mp3/10 Savoy Truffle_vamp_nnls-chroma_chordino_simplechord.lab",
+  "tool": "chordino",
+  "tool_version": null,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.408,
+      "raw_label": "N",
+      "label": "N",
+      "confidence": null
+    },
+    {
+      "start": 1.408,
+      "end": 12.501333333,
+      "raw_label": "E7",
+      "label": "E:7",
+      "confidence": null
+    },
+    {
+      "start": 12.501333333,
+      "end": 16.0,
+      "raw_label": "F#7",
+      "label": "F#:7",
+      "confidence": null
+    },
+    {
+      "start": 16.0,
+      "end": 16.469333333,
+      "raw_label": "Ab7/C",
+      "label": "G#:7/C",
+      "confidence": null
+    },
+    {
+      "start": 16.469333333,
+      "end": 17.706666667,
+      "raw_label": "A7",
+      "label": "A:7",
+      "confidence": null
+    },
+    {
+      "start": 17.706666667,
+      "end": 18.133333333,
+      "raw_label": "F#dim",
+      "label": "F#:dim",
+      "confidence": null
+    },
+    {
+      "start": 18.133333333,
+      "end": 20.437333333,
+      "raw_label": "A",
+      "label": "A:maj",
+      "confidence": null
+    },
+    {
+      "start": 20.437333333,
+      "end": 21.930666667,
+      "raw_label": "G",
+      "label": "G:maj",
+      "confidence": null
+    },
+    {
+      "start": 21.930666667,
+      "end": 22.229333333,
+      "raw_label": "Dm7",
+      "label": "D:min7",
+      "confidence": null
+    },
+    {
+      "start": 22.229333333,
+      "end": 24.234666667,
+      "raw_label": "Em7",
+      "label": "E:min7",
+      "confidence": null
+    },
+    {
+      "start": 24.234666667,
+      "end": 26.154666667,
+      "raw_label": "B",
+      "label": "B:maj",
+      "confidence": null
+    },
+    {
+      "start": 26.154666667,
+      "end": 27.178666667,
+      "raw_label": "D6",
+      "label": "D:6",
+      "confidence": null
+    },
+    {
+      "start": 27.178666667,
+      "end": 27.648,
+      "raw_label": "Ab7",
+      "label": "G#:7",
+      "confidence": null
+    },
+    {
+      "start": 27.648,
+      "end": 28.629333333,
+      "raw_label": "Ebdim",
+      "label": "D#:dim",
+      "confidence": null
+    },
+    {
+      "start": 28.629333333,
+      "end": 32.64,
+      "raw_label": "Em7",
+      "label": "E:min7",
+      "confidence": null
+    },
+    {
+      "start": 32.64,
+      "end": 34.56,
+      "raw_label": "Cmaj7",
+      "label": "C:maj7",
+      "confidence": null
+    },
+    {
+      "start": 34.56,
+      "end": 36.266666667,
+      "raw_label": "Gmaj7",
+      "label": "G:maj7",
+      "confidence": null
+    },
+    {
+      "start": 36.266666667,
+      "end": 47.744,
+      "raw_label": "E7",
+      "label": "E:7",
+      "confidence": null
+    },
+    {
+      "start": 47.744,
+      "end": 51.712,
+      "raw_label": "F#7",
+      "label": "F#:7",
+      "confidence": null
+    },
+    {
+      "start": 51.712,
+      "end": 52.992,
+      "raw_label": "A7",
+      "label": "A:7",
+      "confidence": null
+    },
+    {
+      "start": 52.992,
+      "end": 53.333333333,
+      "raw_label": "F#m7b5",
+      "label": "F#:min7b5",
+      "confidence": null
+    },
+    {
+      "start": 53.333333333,
+      "end": 55.808,
+      "raw_label": "A",
+      "label": "A:maj",
+      "confidence": null
+    },
+    {
+      "start": 55.808,
+      "end": 57.472,
+      "raw_label": "G",
+      "label": "G:maj",
+      "confidence": null
+    },
+    {
+      "start": 57.472,
+      "end": 59.733333333,
+      "raw_label": "Em7",
+      "label": "E:min7",
+      "confidence": null
+    },
+    {
+      "start": 59.733333333,
+      "end": 61.525333333,
+      "raw_label": "B",
+      "label": "B:maj",
+      "confidence": null
+    },
+    {
+      "start": 61.525333333,
+      "end": 61.909333333,
+      "raw_label": "Amaj7",
+      "label": "A:maj7",
+      "confidence": null
+    },
+    {
+      "start": 61.909333333,
+      "end": 63.957333333,
+      "raw_label": "B7",
+      "label": "B:7",
+      "confidence": null
+    },
+    {
+      "start": 63.957333333,
+      "end": 68.010666667,
+      "raw_label": "Em7",
+      "label": "E:min7",
+      "confidence": null
+    },
+    {
+      "start": 68.010666667,
+      "end": 70.016,
+      "raw_label": "C",
+      "label": "C:maj",
+      "confidence": null
+    },
+    {
+      "start": 70.016,
+      "end": 70.997333333,
+      "raw_label": "G/D",
+      "label": "G:/D",
+      "confidence": null
+    },
+    {
+      "start": 70.997333333,
+      "end": 71.936,
+      "raw_label": "N",
+      "label": "N",
+      "confidence": null
+    },
+    {
+      "start": 71.936,
+      "end": 73.6,
+      "raw_label": "E7",
+      "label": "E:7",
+      "confidence": null
+    },
+    {
+      "start": 73.6,
+      "end": 77.312,
+      "raw_label": "A",
+      "label": "A:maj",
+      "confidence": null
+    },
+    {
+      "start": 77.312,
+      "end": 77.568,
+      "raw_label": "E7",
+      "label": "E:7",
+      "confidence": null
+    },
+    {
+      "start": 77.568,
+      "end": 78.378666667,
+      "raw_label": "Gmaj7",
+      "label": "G:maj7",
+      "confidence": null
+    },
+    {
+      "start": 78.378666667,
+      "end": 79.530666667,
+      "raw_label": "B",
+      "label": "B:maj",
+      "confidence": null
+    },
+    {
+      "start": 79.530666667,
+      "end": 81.664,
+      "raw_label": "E7",
+      "label": "E:7",
+      "confidence": null
+    },
+    {
+      "start": 81.664,
+      "end": 85.248,
+      "raw_label": "A",
+      "label": "A:maj",
+      "confidence": null
+    },
+    {
+      "start": 85.248,
+      "end": 86.229333333,
+      "raw_label": "Gmaj7",
+      "label": "G:maj7",
+      "confidence": null
+    },
+    {
+      "start": 86.229333333,
+      "end": 87.253333333,
+      "raw_label": "B",
+      "label": "B:maj",
+      "confidence": null
+    },
+    {
+      "start": 87.253333333,
+      "end": 91.989333333,
+      "raw_label": "E",
+      "label": "E:maj",
+      "confidence": null
+    },
+    {
+      "start": 91.989333333,
+      "end": 94.976,
+      "raw_label": "E7",
+      "label": "E:7",
+      "confidence": null
+    },
+    {
+      "start": 94.976,
+      "end": 95.232,
+      "raw_label": "F",
+      "label": "F:maj",
+      "confidence": null
+    },
+    {
+      "start": 95.232,
+      "end": 98.901333333,
+      "raw_label": "F#",
+      "label": "F#:maj",
+      "confidence": null
+    },
+    {
+      "start": 98.901333333,
+      "end": 102.186666667,
+      "raw_label": "A",
+      "label": "A:maj",
+      "confidence": null
+    },
+    {
+      "start": 102.186666667,
+      "end": 103.04,
+      "raw_label": "Am",
+      "label": "A:min",
+      "confidence": null
+    },
+    {
+      "start": 103.04,
+      "end": 106.88,
+      "raw_label": "G",
+      "label": "G:maj",
+      "confidence": null
+    },
+    {
+      "start": 106.88,
+      "end": 111.061333333,
+      "raw_label": "B",
+      "label": "B:maj",
+      "confidence": null
+    },
+    {
+      "start": 111.061333333,
+      "end": 115.114666667,
+      "raw_label": "Em7",
+      "label": "E:min7",
+      "confidence": null
+    },
+    {
+      "start": 115.114666667,
+      "end": 116.864,
+      "raw_label": "Cmaj7",
+      "label": "C:maj7",
+      "confidence": null
+    },
+    {
+      "start": 116.864,
+      "end": 118.656,
+      "raw_label": "G",
+      "label": "G:maj",
+      "confidence": null
+    },
+    {
+      "start": 118.656,
+      "end": 121.002666667,
+      "raw_label": "E7",
+      "label": "E:7",
+      "confidence": null
+    },
+    {
+      "start": 121.002666667,
+      "end": 124.629333333,
+      "raw_label": "A",
+      "label": "A:maj",
+      "confidence": null
+    },
+    {
+      "start": 124.629333333,
+      "end": 125.568,
+      "raw_label": "Gmaj7",
+      "label": "G:maj7",
+      "confidence": null
+    },
+    {
+      "start": 125.568,
+      "end": 126.464,
+      "raw_label": "B",
+      "label": "B:maj",
+      "confidence": null
+    },
+    {
+      "start": 126.464,
+      "end": 128.682666667,
+      "raw_label": "Em7",
+      "label": "E:min7",
+      "confidence": null
+    },
+    {
+      "start": 128.682666667,
+      "end": 132.394666667,
+      "raw_label": "A",
+      "label": "A:maj",
+      "confidence": null
+    },
+    {
+      "start": 132.394666667,
+      "end": 133.333333333,
+      "raw_label": "Gmaj7",
+      "label": "G:maj7",
+      "confidence": null
+    },
+    {
+      "start": 133.333333333,
+      "end": 134.314666667,
+      "raw_label": "B/F#",
+      "label": "B:/F#",
+      "confidence": null
+    },
+    {
+      "start": 134.314666667,
+      "end": 142.378666667,
+      "raw_label": "E7",
+      "label": "E:7",
+      "confidence": null
+    },
+    {
+      "start": 142.378666667,
+      "end": 142.677333333,
+      "raw_label": "Faug",
+      "label": "F:aug",
+      "confidence": null
+    },
+    {
+      "start": 142.677333333,
+      "end": 145.792,
+      "raw_label": "F#7",
+      "label": "F#:7",
+      "confidence": null
+    },
+    {
+      "start": 145.792,
+      "end": 146.389333333,
+      "raw_label": "Abm7b5/Gb",
+      "label": "G#:min7b5/Gb",
+      "confidence": null
+    },
+    {
+      "start": 146.389333333,
+      "end": 147.584,
+      "raw_label": "A7",
+      "label": "A:7",
+      "confidence": null
+    },
+    {
+      "start": 147.584,
+      "end": 147.925333333,
+      "raw_label": "F#m7b5",
+      "label": "F#:min7b5",
+      "confidence": null
+    },
+    {
+      "start": 147.925333333,
+      "end": 150.4,
+      "raw_label": "A",
+      "label": "A:maj",
+      "confidence": null
+    },
+    {
+      "start": 150.4,
+      "end": 152.106666667,
+      "raw_label": "G",
+      "label": "G:maj",
+      "confidence": null
+    },
+    {
+      "start": 152.106666667,
+      "end": 152.405333333,
+      "raw_label": "A/E",
+      "label": "A:/E",
+      "confidence": null
+    },
+    {
+      "start": 152.405333333,
+      "end": 153.941333333,
+      "raw_label": "Em7",
+      "label": "E:min7",
+      "confidence": null
+    },
+    {
+      "start": 153.941333333,
+      "end": 154.410666667,
+      "raw_label": "Bb",
+      "label": "A#:maj",
+      "confidence": null
+    },
+    {
+      "start": 154.410666667,
+      "end": 157.098666667,
+      "raw_label": "B7",
+      "label": "B:7",
+      "confidence": null
+    },
+    {
+      "start": 157.098666667,
+      "end": 157.525333333,
+      "raw_label": "Ab",
+      "label": "G#:maj",
+      "confidence": null
+    },
+    {
+      "start": 157.525333333,
+      "end": 158.250666667,
+      "raw_label": "F#m7",
+      "label": "F#:min7",
+      "confidence": null
+    },
+    {
+      "start": 158.250666667,
+      "end": 158.592,
+      "raw_label": "Ebmaj7",
+      "label": "D#:maj7",
+      "confidence": null
+    },
+    {
+      "start": 158.592,
+      "end": 162.005333333,
+      "raw_label": "Em",
+      "label": "E:min",
+      "confidence": null
+    },
+    {
+      "start": 162.005333333,
+      "end": 162.56,
+      "raw_label": "G6",
+      "label": "G:6",
+      "confidence": null
+    },
+    {
+      "start": 162.56,
+      "end": 164.010666667,
+      "raw_label": "C",
+      "label": "C:maj",
+      "confidence": null
+    },
+    {
+      "start": 164.010666667,
+      "end": 164.565333333,
+      "raw_label": "Am7",
+      "label": "A:min7",
+      "confidence": null
+    },
+    {
+      "start": 164.565333333,
+      "end": 165.589333333,
+      "raw_label": "G/D",
+      "label": "G:/D",
+      "confidence": null
+    },
+    {
+      "start": 165.589333333,
+      "end": 166.4,
+      "raw_label": "Ebmaj7",
+      "label": "D#:maj7",
+      "confidence": null
+    },
+    {
+      "start": 166.4,
+      "end": 170.154666667,
+      "raw_label": "Em7",
+      "label": "E:min7",
+      "confidence": null
+    },
+    {
+      "start": 170.154666667,
+      "end": 172.288,
+      "raw_label": "C",
+      "label": "C:maj",
+      "confidence": null
+    },
+    {
+      "start": 172.288,
+      "end": 174.165333333,
+      "raw_label": "G",
+      "label": "G:maj",
+      "confidence": null
+    },
+    {
+      "start": 174.165333333,
+      "end": 174.165333333,
+      "raw_label": "N",
+      "label": "N",
+      "confidence": null
+    }
+  ],
+  "metadata": null
+}
